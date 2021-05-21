@@ -1,3 +1,0 @@
-# Problem Definition
-
-## Design automatic wiping machine which operates on single press and able to do accurate and dry wiping process. The machine should be battery operated and must not exceed the 3 times the size of the laptop and it should be light weight. Cost of the machine should be as cheap as possible. The machine should be easily portable and user friendly. The machine should do the work as fast as possible and alert the user after the process is completed.  
