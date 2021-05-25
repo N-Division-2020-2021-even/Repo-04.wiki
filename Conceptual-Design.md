@@ -12,6 +12,6 @@
 10. Placing the machine front of the screen
 11. Placing machine on the table
 12. Providing support to the machine
-
-
+ ### structure tree
+![1234](https://user-images.githubusercontent.com/83767026/119481808-c12ef900-bd70-11eb-9d27-2443e57e5585.jpg)
  
