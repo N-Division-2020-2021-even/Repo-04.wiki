@@ -15,3 +15,19 @@
 #  Function tree 
 ![1234](https://user-images.githubusercontent.com/83767026/119481808-c12ef900-bd70-11eb-9d27-2443e57e5585.jpg)
  
+
+# Morphological Chart
+| SI.No |Functions| Mean 1| Mean 2| Mean 3| Mean 4|
+|------|---------|-------|-------|-------|-------|
+|1 | Indication| LED| Speaker| Display| ------|
+|2| Adjust height| Rack and pinion| Slider| Scissor mechanism| Crank mechanism|
+|3| Switching On/Off| Push button switch| Rotary switch| Slide switch| Roker switch|
+|4| Batteries| Solar cell| Li-ion battery| Lead-acid battery| Nickel metal hydride|
+|5| Hold and unhold cloth| Spring loaded clamp| Trigger clamp| Spring clamp| -----|
+|6| Holding machine| U clamp| D handle| Trolley handle| Cabinet handle|
+|7| Movement| Ball wheel| Omni wheel| Standard wheel| Orientable wheel|
+|8| Wiping screen| Sequential sweep| Single blade arm| Pantograph mechanism| Pin on mechanism|  
+
+
+
+
