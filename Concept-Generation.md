@@ -28,6 +28,10 @@
 |7| Movement| Ball wheel| Omni wheel| Standard wheel| Orientable wheel|
 |8| Wiping screen| Sequential sweep| Single blade arm| Pantograph mechanism| Pin on mechanism|  
 
+# Conceptual Design
+
+
+
 
 
 
