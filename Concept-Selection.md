@@ -10,3 +10,8 @@
 |+ Score|| 38| 0| 7| 22|
 |**-** Score|| -5| 0| -21| -1|
 |Total|| 33| 0| -14| 21|
+
+## Selected Concept
+
+### Design 1
+![IMG-20210602-WA0073](https://user-images.githubusercontent.com/83805298/121006731-dd8a5700-c7ae-11eb-9cbc-c8d16a32dff7.jpg)
