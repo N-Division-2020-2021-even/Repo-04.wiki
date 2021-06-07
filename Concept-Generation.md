@@ -30,6 +30,11 @@
 
 # Conceptual Design
 
+## Design 1
+
+![IMG-20210602-WA0073](https://user-images.githubusercontent.com/83805298/121006731-dd8a5700-c7ae-11eb-9cbc-c8d16a32dff7.jpg)
+
+
  ## Design 2
 
 ![IMG-20210606-WA0008 (2)](https://user-images.githubusercontent.com/83805298/121002938-8aaea080-c7aa-11eb-98d3-19bce0b6a358.jpg)
