@@ -1,1 +1,2 @@
-wiping machine
+laptop screen wiping machine is used to wipe screen of the laptop. This machine is user-friendly and portable. The machine cost would be less ,so that everyone can buy it. This is a dry cleaning machine therefore there will be no harm to laptop screen. Its height can be adjusted. since machine accomodates
+wheels so it easily moveable. 
