@@ -39,6 +39,9 @@
 
 ![IMG-20210606-WA0008 (2)](https://user-images.githubusercontent.com/83805298/121002938-8aaea080-c7aa-11eb-98d3-19bce0b6a358.jpg)
 
+ ##  Design 3
+
+![IMG-20210614-WA0034](https://user-images.githubusercontent.com/83805298/121925172-4434e500-cd5a-11eb-89cc-ecec3ef9d845.jpg)
 
  ## Design 4
 
